@@ -40,7 +40,7 @@ public class sorting {
             System.out.print(mat[k] + ", "   );
 
         }
-        System.out.print("<---- Jalwa to dekho bhai ka🥱🥱😏😏😏" );
+        System.out.print("<---- Jalwa to dekho bhai ka kuch to baat hai🥱🥱😏😏😏" );
 
     }
 }
